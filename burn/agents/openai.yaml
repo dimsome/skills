@@ -1,0 +1,4 @@
+interface:
+  display_name: "Burn"
+  short_description: "Put expiring Codex quota to work in parallel"
+  default_prompt: "Use $burn on the current objective until the work is done or the current allowance ends."
